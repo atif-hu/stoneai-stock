@@ -1,0 +1,10 @@
+{
+  "messages": [],
+  "user_query": "Analyze AAPL stock news",
+  "symbol": "AAPL",
+  "market_data": null,
+  "news_sentiment": null,
+  "quant_analysis": null,
+  "final_analysis": null
+}
+
